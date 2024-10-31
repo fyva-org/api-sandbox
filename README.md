@@ -84,7 +84,7 @@ npm run test
 
 ### BLOG
 
-If you're interested in learning more about how I built this boilerplate, check out my blog post where I explain the process step-by-step:
+If you're interested in learning more about how I built this boilerplate, check out my blog post where I explain the process step-by-step: https://dev.to/giulianaolmos/technical-interview-boilerplate-1-node-typescript-postgresql-an1
 
 ### READMEforProject
 
